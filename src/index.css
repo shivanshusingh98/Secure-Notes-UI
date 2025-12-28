@@ -1,0 +1,32 @@
+/* add google fonts */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* importing the base styles, component styles, and utility classes from Tailwind CSS into this project */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* add custom effect to the table row */
+.MuiDataGrid-row:nth-of-type(odd) {
+  background-color: #e8e6ee;
+}
+
+.MuiDataGrid-row:nth-of-type(even) {
+  background-color: #ffffff;
+}
+
+/* ===========================
+   FIX CHROME AUTOFILL ISSUE
+   (username turning white)
+=========================== */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px rgba(255, 255, 255, 0.1) inset !important;
+  -webkit-text-fill-color: white !important;
+  caret-color: white;
+  transition: background-color 5000s ease-in-out 0s;
+}
